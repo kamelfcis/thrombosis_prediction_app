@@ -1,0 +1,107 @@
+name: thrombosis_prediction_app
+description: AI-Powered Thrombosis Prediction System - Premium Healthcare Application
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.5.1
+  hooks_riverpod: ^2.5.1
+  flutter_hooks: ^0.20.5
+
+  # Routing
+  go_router: ^14.2.7
+
+  # Models & Serialization
+  equatable: ^2.0.5
+
+  # Networking
+  dio: ^5.6.0
+  pretty_dio_logger: ^1.4.0
+
+  # Environment
+  flutter_dotenv: ^5.2.1
+
+  # Supabase
+  supabase_flutter: ^2.6.0
+
+  # UI & Animations
+  flutter_animate: ^4.5.0
+  lottie: ^3.1.2
+  shimmer: ^3.0.0
+  animations: ^2.0.11
+  flutter_staggered_animations: ^1.1.1
+  smooth_page_indicator: ^1.2.0
+  google_fonts: ^6.2.1
+  cached_network_image: ^3.4.1
+  liquid_pull_to_refresh: ^3.0.1
+  flutter_svg: ^2.0.10+1
+
+  # Charts
+  fl_chart: ^0.69.0
+
+  # Storage / Offline
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Notifications
+  flutter_local_notifications: ^17.2.3
+  timezone: ^0.9.4
+  flutter_timezone: ^4.1.0
+
+  # PDF
+  pdf: ^3.11.1
+  printing: ^5.13.2
+
+  # Utilities
+  intl: ^0.20.0
+  uuid: ^4.4.2
+  path_provider: ^2.1.4
+  share_plus: ^10.0.0
+  image_picker: ^1.1.2
+  url_launcher: ^6.3.0
+  connectivity_plus: ^6.1.0
+  local_auth: ^2.3.0
+  permission_handler: ^11.3.1
+  flutter_screenutil: ^5.9.3
+  gap: ^3.0.1
+  auto_size_text: ^3.0.0
+
+  # Voice
+  speech_to_text: ^7.0.0
+  flutter_tts: ^4.2.0
+
+  # Preferences
+  shared_preferences: ^2.3.2
+
+  # Icons & Colors
+  iconsax: ^0.0.8
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icon/app_icon.png
+  adaptive_icon_background: "#6C63FF"
+  adaptive_icon_foreground: assets/icon/app_icon_foreground.png
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
